@@ -32,48 +32,4 @@ Una aplicación web progresiva (PWA) hermosa, responsiva y fácil de usar, dise�
 ├── manifest.json    # Archivo de configuración PWA para instalación móvil
 ├── sw.js            # Service Worker para caché básico offline
 └── README.md        # Documentación del proyecto
-🚀 Instalación y Uso Local
-La aplicación no requiere bases de datos externas ni servidores backend complejos. Todo se ejecuta en el lado del cliente (Frontend).
 
-Clonar el repositorio:
-
-Bash
-git clone [https://github.com/TU-USUARIO/peticiones-oracion.git](https://github.com/TU-USUARIO/peticiones-oracion.git)
-Abrir en el navegador:
-Simplemente haz doble clic en el archivo index.html para abrirlo en tu navegador predeterminado (Chrome, Edge, Safari, Firefox).
-
-Para probar la PWA localmente:
-Para que el navegador reconozca el Service Worker, debes servir los archivos mediante HTTP/HTTPS (no file://). Puedes usar Live Server en VS Code o Python:
-
-Bash
-# Usando Python 3
-python -m http.server 8000
-Luego visita http://localhost:8000.
-
-📲 ¿Cómo instalarla en el celular (PWA)?
-Al estar configurada como Progressive Web App:
-
-Android (Chrome): Abre la web, toca los 3 puntos arriba a la derecha y selecciona "Añadir a la pantalla de inicio" o "Instalar aplicación".
-
-iOS (Safari): Abre la web, toca el botón central de "Compartir" en la barra inferior y elige "Añadir a la pantalla de inicio".
-
-🤝 Contribuciones
-¡Las contribuciones son bienvenidas! Si deseas agregar más categorías, expandir la base de datos de versículos o mejorar el diseño:
-
-Haz un Fork del proyecto.
-
-Crea una nueva rama (git checkout -b feature/NuevaCaracteristica).
-
-Haz commit de tus cambios (git commit -m 'Agrega nueva característica').
-
-Haz push a la rama (git push origin feature/NuevaCaracteristica).
-
-Abre un Pull Request.
-
-📄 Licencia
-Este proyecto está bajo la Licencia MIT - mira el archivo LICENSE.md para más detalles. (Puedes usarlo, modificarlo y compartirlo libremente para tu comunidad).
-
-
-### 💡 Un par de consejos para tu GitHub:
-1. **Sube una captura de pantalla:** En la línea 6 del código de arriba, hay un enlace a la imagen del atardecer. Lo ideal es que tomes una captura de pantalla de tu formulario desde tu celular, la subas a tu repositorio y cambies ese enlace por el de tu propia captura.
-2. **Cambia el nombre de usuario:** En la sección "Instalación y Uso Local", asegúrate de cambiar `TU-USUARIO` por tu usuario real de GitHub en la URL de clonación.

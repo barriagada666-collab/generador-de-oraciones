@@ -2,7 +2,7 @@
 
 Una aplicación web progresiva (PWA) hermosa, responsiva y fácil de usar, diseñada para ayudar a comunidades, iglesias y grupos de intercesión a generar mensajes estructurados de peticiones de oración listos para ser compartidos a través de WhatsApp.
 
-![Captura de pantalla](https://images.unsplash.com/photo-1494548162494-384bba4ab999?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80) *(Puedes reemplazar este enlace con una captura real de tu aplicación)*
+![Captura de pantalla](https://images.unsplash.com/photo-1494548162494-384bba4ab999?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80) *(Puedes reemplazar este enlace con una captura real de tu aplicación)*
 
 ## ✨ Características Principales
 

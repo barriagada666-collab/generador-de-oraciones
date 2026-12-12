@@ -1,7 +1,6 @@
 # 🕊️ Generador de Peticiones de Oración
 
-[![Pages](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/generador-de-oraciones/static.yml?branch=main&label=Pages&logo=github&style=for-the-badge&labelColor=4f46e5)](https://github.com/barriagada666-collab/generador-de-oraciones/actions/workflows/static.yml) [![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&labelColor=7f1d1d&logo=html5&logoColor=white)](https://github.com/barriagada666-collab)
-
+[![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&labelColor=7f1d1d&logo=html5&logoColor=white)](https://github.com/barriagada666-collab) [![Pages](https://img.shields.io/github/actions/workflow/status/barriagada666-collab/generador-de-oraciones/static.yml?branch=main&label=Pages&logo=github&style=for-the-badge&labelColor=4f46e5)](https://github.com/barriagada666-collab/generador-de-oraciones/actions/workflows/static.yml)
 
 Una aplicación web progresiva (PWA) hermosa, responsiva y fácil de usar, diseñada para ayudar a comunidades, iglesias y grupos de intercesión a generar mensajes estructurados de peticiones de oración listos para ser compartidos a través de WhatsApp.
 
